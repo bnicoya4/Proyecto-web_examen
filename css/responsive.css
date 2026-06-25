@@ -1,0 +1,24 @@
+@media(max-width:768px){
+
+    header{
+        flex-direction:column
+    }
+
+    nav ul{
+        flex-direction:column;
+        margin-top:20px;
+    }
+/* estos dos lo que hacen es ajustar la distancia 
+de los bordes y ajustan en el centro , tambien nos
+dicen como colocar la imagen , en este caso vertical
+*/
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .imagenes{
+        grid-template-columns:1fr;
+    }
+
+}

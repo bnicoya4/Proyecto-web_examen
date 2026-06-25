@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Instrucciones - Examen Práctico Desarrollo Web</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#eef2f7;
+    color:#1e293b;
+    padding:40px;
+    line-height:1.7;
+}
+
+.contenedor{
+    max-width:1200px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#0f172a;
+}
+
+h2{
+    margin-top:40px;
+    margin-bottom:15px;
+    color:#1d4ed8;
+    border-left:6px solid #2563eb;
+    padding-left:10px;
+}
+
+h3{
+    margin-top:30px;
+    margin-bottom:10px;
+    color:#0f172a;
+}
+
+p{
+    margin-bottom:15px;
+}
+
+ul{
+    margin-left:25px;
+    margin-bottom:20px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+.codigo{
+    background:#111827;
+    color:#f8fafc;
+    padding:20px;
+    border-radius:10px;
+    overflow:auto;
+    margin:20px 0;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table th{
+    background:#1e40af;
+    color:white;
+    padding:15px;
+}
+
+table td{
+    border:1px solid #ccc;
+    padding:15px;
+}
+
+.nota{
+    background:#dbeafe;
+    padding:20px;
+    border-left:6px solid #2563eb;
+    border-radius:8px;
+    margin-top:20px;
+}
+
+.alerta{
+    background:#fee2e2;
+    padding:20px;
+    border-left:6px solid #dc2626;
+    border-radius:8px;
+    margin-top:20px;
+}
+
+.final{
+    background:#dcfce7;
+    padding:20px;
+    border-left:6px solid #16a34a;
+    border-radius:8px;
+    margin-top:30px;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="contenedor">
+
+<h1>EXAMEN PRÁCTICO FINAL</h1>
+
+<p>
+<strong>Asignatura:</strong> Desarrollo de Páginas Web <br>
+<strong>Tecnologías:</strong> HTML5, CSS3 y JavaScript
+</p>
+
+<div class="nota">
+
+<strong>Objetivo del examen:</strong>
+
+<p>
+Desarrollar un sitio web funcional y visualmente profesional utilizando HTML, CSS y JavaScript, aplicando diseño web moderno, maquetación, programación básica y manipulación de formularios.
+</p>
+
+</div>
+
+<h2>INDICACIONES GENERALES</h2>
+
+<ul>
+
+<li>El estudiante recibirá un proyecto web parcialmente desarrollado.</li>
+
+<li>El proyecto contiene:
+    <ul>
+        <li>Archivos HTML incompletos.</li>
+        <li>Bloques CSS eliminados.</li>
+        <li>JavaScript parcialmente funcional.</li>
+        <li>Estructura base del sitio.</li>
+    </ul>
+</li>
+
+<li>El estudiante deberá completar correctamente el proyecto.</li>
+
+<li>No se permite el uso de Bootstrap ni frameworks externos.</li>
+
+<li>Todo el trabajo deberá realizarse únicamente con HTML, CSS y JavaScript puro.</li>
+
+<li>El sitio debe funcionar correctamente desde el archivo index.html.</li>
+
+</ul>
+
+<h2>ESTRUCTURA DEL SITIO WEB</h2>
+
+<p>
+El sitio deberá contener como mínimo las siguientes páginas:
+</p>
+
+<ul>
+
+<li>Inicio</li>
+
+<li>Servicios</li>
+
+<li>Galería</li>
+
+<li>Contacto</li>
+
+</ul>
+
+<p>
+Todas las páginas deberán estar conectadas mediante un menú funcional.
+</p>
+
+<h2>ACTIVIDADES OBLIGATORIAS</h2>
+
+<ul>
+
+<li>Completar las secciones HTML faltantes.</li>
+
+<li>Agregar contenido profesional.</li>
+
+<li>Corregir errores visuales del sitio.</li>
+
+<li>Completar los bloques CSS eliminados.</li>
+
+<li>Explicar técnicamente las propiedades CSS.</li>
+
+<li>Aplicar diseño responsive.</li>
+
+<li>Completar el código JavaScript faltante.</li>
+
+<li>Implementar un formulario funcional.</li>
+
+<li>Enviar automáticamente los datos hacia WhatsApp.</li>
+
+</ul>
+
+<h2>ESTRUCTURA DE CARPETAS</h2>
+
+<div class="codigo">
+
+proyecto-web/
+
+│
+
+├── instrucciones.html
+
+├── index.html
+
+├── servicios.html
+
+├── galeria.html
+
+├── contacto.html
+
+│
+
+├── css/
+
+│   ├── style.css
+
+│   └── responsive.css
+
+│
+
+├── js/
+
+│   └── app.js
+
+│
+
+└── img/
+
+</div>
+
+<h2>IMPORTANTE</h2>
+
+<div class="alerta">
+
+<p>
+Se eliminaron múltiples bloques CSS del archivo principal style.css y responsive.css.
+</p>
+
+<p>
+El estudiante deberá:
+</p>
+
+<ul>
+
+<li>Analizar el proyecto.</li>
+
+<li>Identificar dónde pertenece cada bloque CSS.</li>
+
+<li>Colocar correctamente el código.</li>
+
+<li>Explicar técnicamente qué hace cada propiedad.</li>
+
+<li>Indicar el resultado visual esperado.</li>
+
+</ul>
+
+</div>
+
+<h2>BLOQUES CSS ELIMINADOS</h2>
+
+<h3>Bloque 1 - Hover de tarjetas</h3>
+
+<p>
+Este bloque fue eliminado del estilo de las tarjetas.
+Debe colocarse correctamente en style.css.
+</p>
+
+<div class="codigo">
+
+.card:hover{
+
+    transform:translateY(-10px);
+    transition:.3s;
+
+}
+
+</div>
+
+<p><strong>El estudiante debe explicar:</strong></p>
+
+<ul>
+
+<li>Qué hace transform.</li>
+
+<li>Qué hace translateY.</li>
+
+<li>Qué hace transition.</li>
+
+<li>Qué efecto visual se genera.</li>
+
+</ul>
+
+<h3>Bloque 2 - Organización Flexbox</h3>
+
+<p>
+Este bloque fue eliminado de la clase .cards.
+Debe colocarse correctamente.
+</p>
+
+<div class="codigo">
+
+justify-content:center;
+gap:20px;
+padding:50px;
+
+</div>
+
+<p><strong>El estudiante debe explicar:</strong></p>
+
+<ul>
+
+<li>Qué hace justify-content.</li>
+
+<li>Qué hace gap.</li>
+
+<li>Qué hace padding.</li>
+
+<li>Cómo funciona Flexbox.</li>
+
+</ul>
+
+<h3>Bloque 3 - CSS Grid</h3>
+
+<p>
+Este bloque fue eliminado de la galería.
+Debe colocarse en .imagenes.
+</p>
+
+<div class="codigo">
+
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+
+</div>
+
+<p><strong>El estudiante debe explicar:</strong></p>
+
+<ul>
+
+<li>Qué hace repeat().</li>
+
+<li>Qué significa 1fr.</li>
+
+<li>Cómo funciona CSS Grid.</li>
+
+</ul>
+
+<h3>Bloque 4 - Responsive Design</h3>
+
+<p>
+Este bloque fue eliminado del archivo responsive.css.
+Debe colocarse correctamente dentro del media query.
+</p>
+
+<div class="codigo">
+
+.cards{
+    flex-direction:column;
+    align-items:center;
+}
+
+.imagenes{
+    grid-template-columns:1fr;
+}
+
+</div>
+
+<p><strong>El estudiante debe explicar:</strong></p>
+
+<ul>
+
+<li>Qué hace flex-direction.</li>
+
+<li>Qué hace align-items.</li>
+
+<li>Qué hace grid-template-columns:1fr.</li>
+
+<li>Qué es responsive design.</li>
+
+</ul>
+
+<h3>Bloque 5 - Botones</h3>
+
+<p>
+Este bloque fue eliminado del botón principal.
+Debe colocarse correctamente.
+</p>
+
+<div class="codigo">
+
+cursor:pointer;
+background:#22c55e;
+color:white;
+
+</div>
+
+<p><strong>El estudiante debe explicar:</strong></p>
+
+<ul>
+
+<li>Qué hace cursor:pointer.</li>
+
+<li>Qué hace background.</li>
+
+<li>Qué hace color.</li>
+
+</ul>
+
+<h2>JAVASCRIPT A COMPLETAR</h2>
+
+<p>
+El archivo app.js fue entregado parcialmente incompleto.
+</p>
+
+<div class="codigo">
+
+function enviarWhatsApp(){
+
+    let nombre = document.getElementById("nombre").value;
+
+    // COMPLETAR CÓDIGO
+
+}
+
+</div>
+
+<p><strong>El estudiante deberá:</strong></p>
+
+<ul>
+
+<li>Capturar todos los datos del formulario.</li>
+
+<li>Validar campos vacíos.</li>
+
+<li>Construir dinámicamente el mensaje.</li>
+
+<li>Utilizar encodeURIComponent.</li>
+
+<li>Enviar automáticamente hacia WhatsApp.</li>
+
+<li>Mostrar mensajes visuales al usuario.</li>
+
+</ul>
+
+<h2>REQUISITOS VISUALES</h2>
+
+<ul>
+
+<li>Diseño moderno y profesional.</li>
+
+<li>Uso correcto de colores.</li>
+
+<li>Tarjetas modernas.</li>
+
+<li>Efectos visuales hover.</li>
+
+<li>Responsive design.</li>
+
+<li>Formulario elegante.</li>
+
+<li>Correcta distribución visual.</li>
+
+</ul>
+
+<h2>RÚBRICA DE EVALUACIÓN</h2>
+
+<table>
+
+<tr>
+<th>Criterio</th>
+<th>Puntaje</th>
+</tr>
+
+<tr>
+<td>Estructura HTML correcta</td>
+<td>5 pts</td>
+</tr>
+
+<tr>
+<td>Navegación funcional entre páginas</td>
+<td>5 pts</td>
+</tr>
+
+<tr>
+<td>Aplicación correcta de CSS</td>
+<td>8 pts</td>
+</tr>
+
+<tr>
+<td>Explicación técnica del CSS</td>
+<td>10 pts</td>
+</tr>
+
+<tr>
+<td>Diseño Responsive</td>
+<td>5 pts</td>
+</tr>
+
+<tr>
+<td>Formulario funcional</td>
+<td>5 pts</td>
+</tr>
+
+<tr>
+<td>JavaScript funcional</td>
+<td>7 pts</td>
+</tr>
+
+<tr>
+<td>Integración con WhatsApp</td>
+<td>2 pts</td>
+</tr>
+
+<tr>
+<td>Diseño visual y creatividad</td>
+<td>3 pts</td>
+</tr>
+
+</table>
+
+<p style="margin-top:20px;">
+<strong>Total: 50 puntos</strong>
+</p>
+
+<h2>CRITERIOS IMPORTANTES</h2>
+
+<div class="alerta">
+
+<ul>
+
+<li>Copiar proyectos completos reducirá la calificación.</li>
+
+<li>El código debe ser comprendido y explicado.</li>
+
+<li>Errores funcionales afectan directamente la evaluación.</li>
+
+<li>El sitio debe abrir correctamente desde index.html.</li>
+
+<li>Todos los enlaces y páginas deben funcionar.</li>
+
+</ul>
+
+</div>
+
+<h2>ENTREGA</h2>
+
+<ul>
+
+<li>Entregar carpeta completa del proyecto.</li>
+
+<li>No modificar nombres de archivos.</li>
+
+<li>Mantener estructura organizada.</li>
+
+<li>Todos los archivos deben funcionar correctamente.</li>
+
+</ul>
+
+<div class="final">
+
+<strong>Importante:</strong>
+
+<p>
+Durante la evaluación práctica el estudiante podrá ser consultado sobre cualquier parte del código desarrollado y deberá explicar técnicamente su funcionamiento.
+</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
